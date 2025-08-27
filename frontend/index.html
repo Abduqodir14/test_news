@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новостной Портал</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">📰 Новостной Портал</h1>
+            <div class="header-controls">
+                <select id="categoryFilter" class="category-filter">
+                    <option value="">Все категории</option>
+                    <option value="Technology">Технологии</option>
+                    <option value="Science">Наука</option>
+                    <option value="Business">Бизнес</option>
+                    <option value="Health">Здоровье</option>
+                    <option value="Environment">Экология</option>
+                    <option value="Education">Образование</option>
+                    <option value="Politics">Политика</option>
+                    <option value="Sports">Спорт</option>
+                </select>
+                <button id="generateNewsBtn" class="generate-btn">Генерировать новости</button>
+                <div class="connection-status" id="connectionStatus">
+                    <span class="status-indicator"></span>
+                    <span class="status-text">Подключение...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="news-header">
+                <h2>Последние новости</h2>
+                <div class="news-stats">
+                    <span id="newsCount">Загрузка...</span>
+                </div>
+            </div>
+            
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Загрузка новостей...</p>
+            </div>
+            
+            <div class="news-grid" id="newsGrid">
+                <!-- News articles will be inserted here -->
+            </div>
+            
+            <div class="load-more-container">
+                <button id="loadMoreBtn" class="load-more-btn" style="display: none;">
+                    Загрузить еще
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <span class="notification-text"></span>
+            <button class="notification-close">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
